@@ -3,7 +3,7 @@ export const profileData = {
   role: "Siswa Rekayasa Perangkat Lunak | Web & Mobile Developer",
   location: "Jakarta Timur, DKI Jakarta",
   email: "tinovallen693@gmail.com",
-  phone: "+62 895-3645-04681",
+  phone: "+62 892-0000-0000",
   github: "https://github.com/Juna6799",
   summary:
     "Siswa Rekayasa Perangkat Lunak yang ambisius dan adaptif di SMK Negeri 64 Jakarta, dengan fondasi kuat dalam pengembangan web modern dan aplikasi mobile. Berpengalaman membangun aplikasi fungsional mulai dari desain basis data hingga antarmuka pengguna.",
@@ -14,7 +14,7 @@ export const profileDataEn = {
   role: "Software Engineering Student | Web & Mobile Developer",
   location: "East Jakarta, DKI Jakarta",
   email: "tinovallen693@gmail.com",
-  phone: "+62 895-3645-04681",
+  phone: "+62 892-0000-0000",
   github: "https://github.com/Juna6799",
   summary:
     "Ambitious and adaptable Software Engineering student at SMK Negeri 64 Jakarta with a strong foundation in modern web development and mobile app development. Experienced in building functional applications from database architecture to user interface design.",
