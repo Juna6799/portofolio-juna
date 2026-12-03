@@ -2,7 +2,7 @@ export const profileData = {
   name: "Junaedy Benares Valentino",
   role: "Siswa Rekayasa Perangkat Lunak | Web & Mobile Developer",
   location: "Jakarta Timur, DKI Jakarta",
-  email: "tinovallen693@gmail.com",
+  email: "vallen@gmail.com",
   phone: "+62 892-0000-0000",
   github: "https://github.com/Juna6799",
   summary:
@@ -13,7 +13,7 @@ export const profileDataEn = {
   name: "Junaedy Benares Valentino",
   role: "Software Engineering Student | Web & Mobile Developer",
   location: "East Jakarta, DKI Jakarta",
-  email: "tinovallen693@gmail.com",
+  email: "vallen@gmail.com",
   phone: "+62 892-0000-0000",
   github: "https://github.com/Juna6799",
   summary:
