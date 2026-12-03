@@ -16,6 +16,7 @@ import "./App.css";
 function App() {
   const [filter, setFilter] = useState("All");
   const [lang, setLang] = useState("id");
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const activeProfile = lang === "id" ? profileData : profileDataEn;
   const activeSkills = lang === "id" ? skillsData : skillsDataEn;
@@ -47,42 +48,63 @@ function App() {
           color="var(--primary)"
           className="nav-brand"
         />
-        <ul className="nav-links">
-          <li>
-            <a href="#about">{lang === "id" ? "Tentang" : "About"}</a>
-          </li>
-          <li>
-            <a href="#experience">
-              {lang === "id" ? "Pendidikan & Pengalaman" : "Education & Experience"}
-            </a>
-          </li>
-          <li>
-            <a href="#skills">{lang === "id" ? "Keahlian" : "Skills"}</a>
-          </li>
-          <li>
-            <a href="#projects">{lang === "id" ? "Proyek" : "Projects"}</a>
-          </li>
-          <li>
-            <a href="#contact">{lang === "id" ? "Kontak" : "Contact"}</a>
-          </li>
-        </ul>
+        <div id="mobile-navigation" className={`nav-menu ${menuOpen ? "is-open" : ""}`}>
+          <ul className="nav-links">
+            <li>
+              <a href="#about" onClick={() => setMenuOpen(false)}>
+                {lang === "id" ? "Tentang" : "About"}
+              </a>
+            </li>
+            <li>
+              <a href="#experience" onClick={() => setMenuOpen(false)}>
+                {lang === "id" ? "Pendidikan & Pengalaman" : "Education & Experience"}
+              </a>
+            </li>
+            <li>
+              <a href="#skills" onClick={() => setMenuOpen(false)}>
+                {lang === "id" ? "Keahlian" : "Skills"}
+              </a>
+            </li>
+            <li>
+              <a href="#projects" onClick={() => setMenuOpen(false)}>
+                {lang === "id" ? "Proyek" : "Projects"}
+              </a>
+            </li>
+            <li>
+              <a href="#contact" onClick={() => setMenuOpen(false)}>
+                {lang === "id" ? "Kontak" : "Contact"}
+              </a>
+            </li>
+          </ul>
 
-        <div className="lang-switcher">
-          <button
-            type="button"
-            className={`filter-btn ${lang === "id" ? "active" : ""}`}
-            onClick={() => setLang("id")}
-          >
-            ID
-          </button>
-          <button
-            type="button"
-            className={`filter-btn ${lang === "en" ? "active" : ""}`}
-            onClick={() => setLang("en")}
-          >
-            EN
-          </button>
+          <div className="lang-switcher">
+            <button
+              type="button"
+              className={`filter-btn ${lang === "id" ? "active" : ""}`}
+              onClick={() => setLang("id")}
+            >
+              ID
+            </button>
+            <button
+              type="button"
+              className={`filter-btn ${lang === "en" ? "active" : ""}`}
+              onClick={() => setLang("en")}
+            >
+              EN
+            </button>
+          </div>
         </div>
+
+        <button
+          type="button"
+          className="hamburger-button"
+          aria-label={menuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-navigation"
+          onClick={() => setMenuOpen((isOpen) => !isOpen)}
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
       </nav>
 
       <header id="about" className="hero">
