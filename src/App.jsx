@@ -112,20 +112,21 @@ function App() {
           {lang === "id" ? "Halo Perkenalkan Nama Saya" : "Hi, My Name Is"}
         </p>
         <StrokeText
+          key={lang}
           text={activeProfile.name}
-          trigger="scroll"
+          trigger="mount"
           strokeColor="var(--primary)"
           fillColor="var(--text-main)"
           strokeStyle="solid"
           strokeWidth={1.8}
-          drawDuration={1.5}
+          drawDuration={1.4}
           fillDelay={0.2}
-          stagger={0.035}
+          stagger={0.03}
           fillMode="wipe"
           wipeFrom="left"
-          fontSize={84}
+          fontSize={52}
           fontWeight={800}
-          letterSpacing={-3}
+          letterSpacing={-1}
           hoverRedraw
           className="hero-title-stroke"
         />
